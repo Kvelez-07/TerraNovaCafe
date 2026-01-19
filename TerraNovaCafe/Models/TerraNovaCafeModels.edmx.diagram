@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ea36ba3ab4e64841b47b3c3145ebf4fe" Name="Diagram1">
+        <EntityTypeShape EntityType="TerraNovaCafeModel.AppUsers" Width="1.5" PointX="0.75" PointY="11.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.Articles" Width="1.5" PointX="3" PointY="25.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.Currencies" Width="1.5" PointX="0.75" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.Customers" Width="1.5" PointX="3.75" PointY="11.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.Enterprises" Width="1.5" PointX="7.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.ExchangeRates" Width="1.5" PointX="3" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.Families" Width="1.5" PointX="0.75" PointY="25.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.InventoryMovements" Width="1.5" PointX="5.25" PointY="25.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.InvoiceDetails" Width="1.5" PointX="8.25" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.Invoices" Width="1.5" PointX="6" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.PaymentTypes" Width="1.5" PointX="0.75" PointY="19" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.Providers" Width="1.5" PointX="0.75" PointY="21.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.PurchaseDetails" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.Purchases" Width="1.5" PointX="3" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.Roles" Width="1.5" PointX="1.5" PointY="16.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.SaleHistories" Width="1.5" PointX="8.25" PointY="11" IsExpanded="true" />
+        <EntityTypeShape EntityType="TerraNovaCafeModel.sysdiagrams" Width="1.5" PointX="9.75" PointY="0.75" IsExpanded="true" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_AppUsers_RoleId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_Invoices_UserId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_Purchases_UserId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_Articles_FamilyId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_InventoryMovements_ArticleId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_InvoiceDetails_ArticleId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_PurchaseDetails_ArticleId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_ExchangeRates_CurrencyId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_Invoices_CurrencyId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_Purchases_CurrencyId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_Invoices_CustomerId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_InvoiceDetails_InvoiceId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_Invoices_PaymentTypeId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_SaleHistories_InvoiceId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_Purchases_PaymentTypeId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_Purchases_ProviderId" ManuallyRouted="false" />
+        <AssociationConnector Association="TerraNovaCafeModel.FK_PurchaseDetails_PurchaseId" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
